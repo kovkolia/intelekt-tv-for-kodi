@@ -1,0 +1,244 @@
+msgid ""
+msgstr ""
+"Language: en_GB\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#32000"
+msgid "Intelekt TV"
+msgstr ""
+
+msgctxt "#32001"
+msgid "Stalker portal URL"
+msgstr ""
+
+msgctxt "#32002"
+msgid "Login"
+msgstr ""
+
+msgctxt "#32003"
+msgid "Password"
+msgstr ""
+
+msgctxt "#32004"
+msgid "Registered MAC"
+msgstr ""
+
+msgctxt "#32005"
+msgid "Provider dev_id"
+msgstr ""
+
+msgctxt "#32006"
+msgid "I accept plaintext HTTP credential exposure"
+msgstr ""
+
+msgctxt "#32010"
+msgid "All channels"
+msgstr ""
+
+msgctxt "#32011"
+msgid "Categories"
+msgstr ""
+
+msgctxt "#32012"
+msgid "Settings"
+msgstr ""
+
+msgctxt "#32020"
+msgid "Configure your Intelekt TV account"
+msgstr ""
+
+msgctxt "#32021"
+msgid "Confirm plaintext HTTP risk in settings"
+msgstr ""
+
+msgctxt "#32022"
+msgid "Invalid MAC or dev_id"
+msgstr ""
+
+msgctxt "#32023"
+msgid "Invalid portal URL"
+msgstr ""
+
+msgctxt "#32024"
+msgid "Authentication was not confirmed"
+msgstr ""
+
+msgctxt "#32025"
+msgid "Handshake failed"
+msgstr ""
+
+msgctxt "#32026"
+msgid "Cannot connect to portal"
+msgstr ""
+
+msgctxt "#32027"
+msgid "Invalid channel catalog"
+msgstr ""
+
+msgctxt "#32028"
+msgid "Video link unavailable"
+msgstr ""
+
+msgctxt "#32029"
+msgid "Provider rejected request"
+msgstr ""
+
+msgctxt "#32030"
+msgid "Unable to complete request"
+msgstr ""
+
+msgctxt "#32013"
+msgid "Favorites"
+msgstr ""
+
+msgctxt "#32014"
+msgid "Refresh channel list"
+msgstr ""
+
+msgctxt "#32015"
+msgid "Add to favorites"
+msgstr ""
+
+msgctxt "#32016"
+msgid "Remove from favorites"
+msgstr ""
+
+msgctxt "#32031"
+msgid "Channel not found"
+msgstr ""
+
+msgctxt "#32032"
+msgid "Refresh failed: showing saved channels"
+msgstr ""
+
+msgctxt "#32040"
+msgid "Channel list"
+msgstr ""
+
+msgctxt "#32041"
+msgid "Refresh interval"
+msgstr ""
+
+msgctxt "#32042"
+msgid "5 minutes"
+msgstr ""
+
+msgctxt "#32043"
+msgid "15 minutes"
+msgstr ""
+
+msgctxt "#32044"
+msgid "1 hour"
+msgstr ""
+
+msgctxt "#32045"
+msgid "4 hours"
+msgstr ""
+
+msgctxt "#32046"
+msgid "Channel order"
+msgstr ""
+
+msgctxt "#32047"
+msgid "Provider order"
+msgstr ""
+
+msgctxt "#32048"
+msgid "Channel number"
+msgstr ""
+
+msgctxt "#32049"
+msgid "Name"
+msgstr ""
+
+msgctxt "#32050"
+msgid "Show channel logos"
+msgstr ""
+
+msgctxt "#32033"
+msgid "Program guide unavailable"
+msgstr ""
+
+msgctxt "#32034"
+msgid "This program is no longer available in the archive"
+msgstr ""
+
+msgctxt "#32035"
+msgid "Program guide and archive"
+msgstr ""
+
+msgctxt "#32036"
+msgid "Today"
+msgstr ""
+
+msgctxt "#32037"
+msgid "Previous page"
+msgstr ""
+
+msgctxt "#32038"
+msgid "Next page"
+msgstr ""
+
+msgctxt "#32039"
+msgid "This program cannot be played yet"
+msgstr ""
+
+msgctxt "#32051"
+msgid "Live pause (experimental)"
+msgstr ""
+
+msgctxt "#32052"
+msgid "Enable local buffer to pause live TV"
+msgstr ""
+
+msgctxt "#32053"
+msgid "Enable InputStream FFmpeg Direct to pause live TV"
+msgstr ""
+
+msgctxt "#32054"
+msgid "Automatically play the next programme"
+msgstr ""
+
+msgctxt "#32055"
+msgid "Archive"
+msgstr ""
+
+msgctxt "#32056"
+msgid "Check connection"
+msgstr ""
+
+msgctxt "#32057"
+msgid "Signed in and retrieved the channel list."
+msgstr ""
+
+msgctxt "#32058"
+msgid "The provider rejected the device identifier. Check the MAC and dev_id."
+msgstr ""
+
+msgctxt "#32059"
+msgid "The portal redirected the request. Ask the provider for the correct URL."
+msgstr ""
+
+msgctxt "#32060"
+msgid "The HTTPS certificate could not be verified."
+msgstr ""
+
+msgctxt "#32061"
+msgid "The provider is limiting requests. Try again later."
+msgstr ""
+
+msgctxt "#32062"
+msgid "The provider server is temporarily unavailable."
+msgstr ""
+
+msgctxt "#32063"
+msgid "Signed in, but no channels are available. Check your subscription with the provider."
+msgstr ""
+
+msgctxt "#32064"
+msgid "The server returned an invalid response."
+msgstr ""
+
+msgctxt "#32065"
+msgid "The server returned an empty response."
+msgstr ""

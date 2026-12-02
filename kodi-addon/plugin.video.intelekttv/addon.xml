@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.intelekttv" name="Intelekt TV for Kodi" version="0.4.0" provider-name="Community contributors">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Open source IPTV provider client for Kodi</summary>
+    <summary lang="uk_UA">Відкритий IPTV-клієнт для Kodi</summary>
+    <description lang="en_GB">Live channels, program guide, archive and current-programme startover for supported subscribers. Optional local-buffer live pause requires InputStream FFmpeg Direct. Intelekt TV is the first provider.</description>
+    <description lang="uk_UA">Канали, телепрограма, архів і запуск поточної передачі з початку. Необов’язкова пауза ефіру потребує InputStream FFmpeg Direct. Перший провайдер — Intelekt TV.</description>
+    <disclaimer lang="en_GB">Requires a legitimate subscription. Intelekt currently uses unencrypted HTTP: account details are not protected in transit.</disclaimer>
+    <disclaimer lang="uk_UA">Потрібна чинна підписка. Intelekt наразі використовує незашифрований HTTP.</disclaimer>
+    <platform>all</platform>
+    <license>GPL-3.0-or-later</license>
+    <source>https://github.com/kovkolia/intelekt-tv-for-kodi</source>
+  </extension>
+</addon>

@@ -1,0 +1,244 @@
+msgid ""
+msgstr ""
+"Language: uk_UA\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#32000"
+msgid "Intelekt TV"
+msgstr "Intelekt TV"
+
+msgctxt "#32001"
+msgid "Stalker portal URL"
+msgstr "Адреса Stalker-порталу"
+
+msgctxt "#32002"
+msgid "Login"
+msgstr "Логін"
+
+msgctxt "#32003"
+msgid "Password"
+msgstr "Пароль"
+
+msgctxt "#32004"
+msgid "Registered MAC"
+msgstr "Зареєстрований MAC"
+
+msgctxt "#32005"
+msgid "Provider dev_id"
+msgstr "dev_id від провайдера"
+
+msgctxt "#32006"
+msgid "I accept plaintext HTTP credential exposure"
+msgstr "Я приймаю ризик передавання даних через незашифрований HTTP"
+
+msgctxt "#32010"
+msgid "All channels"
+msgstr "Усі канали"
+
+msgctxt "#32011"
+msgid "Categories"
+msgstr "Категорії"
+
+msgctxt "#32012"
+msgid "Settings"
+msgstr "Налаштування"
+
+msgctxt "#32020"
+msgid "Configure your Intelekt TV account"
+msgstr "Заповни налаштування Intelekt TV"
+
+msgctxt "#32021"
+msgid "Confirm plaintext HTTP risk in settings"
+msgstr "Підтвердь ризик незашифрованого HTTP у налаштуваннях"
+
+msgctxt "#32022"
+msgid "Invalid MAC or dev_id"
+msgstr "Некоректний MAC або dev_id"
+
+msgctxt "#32023"
+msgid "Invalid portal URL"
+msgstr "Некоректна адреса порталу"
+
+msgctxt "#32024"
+msgid "Authentication was not confirmed"
+msgstr "Авторизацію не підтверджено"
+
+msgctxt "#32025"
+msgid "Handshake failed"
+msgstr "Handshake не пройдено"
+
+msgctxt "#32026"
+msgid "Cannot connect to portal"
+msgstr "Немає з’єднання з порталом"
+
+msgctxt "#32027"
+msgid "Invalid channel catalog"
+msgstr "Сервер повернув некоректний каталог"
+
+msgctxt "#32028"
+msgid "Video link unavailable"
+msgstr "Посилання на відео недоступне"
+
+msgctxt "#32029"
+msgid "Provider rejected request"
+msgstr "Сервер відхилив запит"
+
+msgctxt "#32030"
+msgid "Unable to complete request"
+msgstr "Не вдалося виконати дію"
+
+msgctxt "#32013"
+msgid "Favorites"
+msgstr "Обране"
+
+msgctxt "#32014"
+msgid "Refresh channel list"
+msgstr "Оновити список каналів"
+
+msgctxt "#32015"
+msgid "Add to favorites"
+msgstr "Додати до обраного"
+
+msgctxt "#32016"
+msgid "Remove from favorites"
+msgstr "Вилучити з обраного"
+
+msgctxt "#32031"
+msgid "Channel not found"
+msgstr "Канал не знайдено"
+
+msgctxt "#32032"
+msgid "Refresh failed: showing saved channels"
+msgstr "Не вдалося оновити — показано збережений список"
+
+msgctxt "#32040"
+msgid "Channel list"
+msgstr "Список каналів"
+
+msgctxt "#32041"
+msgid "Refresh interval"
+msgstr "Частота оновлення"
+
+msgctxt "#32042"
+msgid "5 minutes"
+msgstr "5 хвилин"
+
+msgctxt "#32043"
+msgid "15 minutes"
+msgstr "15 хвилин"
+
+msgctxt "#32044"
+msgid "1 hour"
+msgstr "1 година"
+
+msgctxt "#32045"
+msgid "4 hours"
+msgstr "4 години"
+
+msgctxt "#32046"
+msgid "Channel order"
+msgstr "Порядок каналів"
+
+msgctxt "#32047"
+msgid "Provider order"
+msgstr "Порядок провайдера"
+
+msgctxt "#32048"
+msgid "Channel number"
+msgstr "Номер каналу"
+
+msgctxt "#32049"
+msgid "Name"
+msgstr "Назва"
+
+msgctxt "#32050"
+msgid "Show channel logos"
+msgstr "Показувати логотипи каналів"
+
+msgctxt "#32033"
+msgid "Program guide unavailable"
+msgstr "Телепрограма недоступна"
+
+msgctxt "#32034"
+msgid "This program is no longer available in the archive"
+msgstr "Ця передача вже недоступна в архіві"
+
+msgctxt "#32035"
+msgid "Program guide and archive"
+msgstr "Телепрограма й архів"
+
+msgctxt "#32036"
+msgid "Today"
+msgstr "Сьогодні"
+
+msgctxt "#32037"
+msgid "Previous page"
+msgstr "Попередня сторінка"
+
+msgctxt "#32038"
+msgid "Next page"
+msgstr "Наступна сторінка"
+
+msgctxt "#32039"
+msgid "This program cannot be played yet"
+msgstr "Передачу поки не можна відтворити"
+
+msgctxt "#32051"
+msgid "Live pause (experimental)"
+msgstr "Пауза ефіру (експериментально)"
+
+msgctxt "#32052"
+msgid "Enable local buffer to pause live TV"
+msgstr "Увімкнути локальний буфер для паузи ефіру"
+
+msgctxt "#32053"
+msgid "Enable InputStream FFmpeg Direct to pause live TV"
+msgstr "Для паузи ефіру увімкни InputStream FFmpeg Direct"
+
+msgctxt "#32054"
+msgid "Automatically play the next programme"
+msgstr "Автоматично відтворювати наступну передачу"
+
+msgctxt "#32055"
+msgid "Archive"
+msgstr "Архів"
+
+msgctxt "#32056"
+msgid "Check connection"
+msgstr "Перевірити підключення"
+
+msgctxt "#32057"
+msgid "Signed in and retrieved the channel list."
+msgstr "Авторизація пройшла, список каналів отримано."
+
+msgctxt "#32058"
+msgid "The provider rejected the device identifier. Check the MAC and dev_id."
+msgstr "Провайдер відхилив ідентифікатор пристрою. Звір MAC і dev_id."
+
+msgctxt "#32059"
+msgid "The portal redirected the request. Ask the provider for the correct URL."
+msgstr "Портал перенаправляє запит. Уточни його адресу в провайдера."
+
+msgctxt "#32060"
+msgid "The HTTPS certificate could not be verified."
+msgstr "Сертифікат HTTPS порталу не пройшов перевірку."
+
+msgctxt "#32061"
+msgid "The provider is limiting requests. Try again later."
+msgstr "Провайдер обмежив частоту запитів. Повтори пізніше."
+
+msgctxt "#32062"
+msgid "The provider server is temporarily unavailable."
+msgstr "Сервер провайдера тимчасово недоступний."
+
+msgctxt "#32063"
+msgid "Signed in, but no channels are available. Check your subscription with the provider."
+msgstr "Вхід успішний, але каталог порожній. Уточни пакет у провайдера."
+
+msgctxt "#32064"
+msgid "The server returned an invalid response."
+msgstr "Сервер повернув некоректну відповідь."
+
+msgctxt "#32065"
+msgid "The server returned an empty response."
+msgstr "Сервер повернув порожню відповідь."
